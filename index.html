@@ -166,6 +166,27 @@ section{padding:88px 20px;}
 .porq-item h4{color:#f0d8cc;font-family:'Playfair Display',serif;font-size:1rem;margin-bottom:8px;}
 .porq-item p{color:rgba(255,255,255,.45);font-size:.86rem;line-height:1.75;font-weight:300;}
 
+/* OPINIONES DE GOOGLE */
+.opiniones{background:var(--beige);scroll-margin-top:64px;}
+.op-resumen{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:8px;}
+.op-nota{font-family:'Playfair Display',serif;font-size:2.6rem;color:var(--marron);font-weight:700;line-height:1;}
+.op-resumen-stars{color:#e3a82b;font-size:1.3rem;letter-spacing:2px;}
+.op-resumen-txt{color:var(--gris);font-size:.85rem;}
+.op-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-top:40px;}
+.op-card{background:#fff;border:1px solid var(--beige-oscuro);border-radius:4px;padding:26px 24px;display:flex;flex-direction:column;gap:14px;}
+.op-stars{color:#e3a82b;font-size:1rem;letter-spacing:2px;}
+.op-texto{color:var(--marron-claro);font-size:.92rem;line-height:1.8;font-weight:300;flex:1;}
+.op-autor{color:var(--marron);font-weight:700;font-size:.85rem;}
+.op-autor span{color:var(--gris);font-weight:400;font-size:.78rem;}
+.opiniones:not(.op-abiertas) .op-extra{display:none;}
+.op-acciones{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px;}
+.op-btn{padding:12px 26px;border-radius:2px;text-decoration:none;font-size:.8rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;transition:all .3s;cursor:pointer;font-family:'Lato',sans-serif;}
+.op-btn.primario{background:var(--marron);color:#fff;border:1px solid var(--marron);}
+.op-btn.primario:hover{background:var(--rosa-oscuro);border-color:var(--rosa-oscuro);}
+.op-btn.secundario{background:transparent;color:var(--marron);border:1px solid var(--rosa-oscuro);}
+.op-btn.secundario:hover{background:var(--rosa-oscuro);color:#fff;}
+.op-nota-pie{text-align:center;color:var(--gris);font-size:.75rem;margin-top:18px;}
+
 /* ZONAS */
 .zonas-seo{background:var(--blanco);}
 .zonas-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:44px;}
@@ -251,6 +272,7 @@ footer span{color:#f0d8cc;}
   <div class="nav-links">
     <a href="#sobre">Sobre mí</a>
     <a href="#servicios">Servicios</a>
+    <a href="#opiniones">Opiniones</a>
     <a href="#faq">Consultas frecuentes</a>
     <a href="#zonas">Zonas</a>
     <a href="#contacto">Contacto</a>
@@ -281,6 +303,7 @@ footer span{color:#f0d8cc;}
       <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Atención personalizada</div></div>
       <div class="stat"><div class="stat-num">6</div><div class="stat-label">Zonas atendidas</div></div>
       <div class="stat"><div class="stat-num">3</div><div class="stat-label">Matrículas activas</div></div>
+      <a class="stat" href="#opiniones" style="text-decoration:none;"><div class="stat-num">5,0 ★</div><div class="stat-label">25 opiniones en Google</div></a>
     </div>
   </div>
 </section>
@@ -422,6 +445,145 @@ footer span{color:#f0d8cc;}
         <p>Matriculada en Capital Federal, Provincia de Buenos Aires y Fuero Federal. Cobertura completa en distintas jurisdicciones.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- OPINIONES DE GOOGLE -->
+<section class="opiniones" id="opiniones">
+  <div class="container">
+    <span class="section-tag">Opiniones de clientes</span>
+    <h2 class="section-title">Lo que dicen quienes nos eligieron</h2>
+    <div class="divider-line"></div>
+    <div class="op-resumen">
+      <div class="op-nota">5,0</div>
+      <div>
+        <div class="op-resumen-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <div class="op-resumen-txt">25 opiniones en Google · Estudio Jurídico Agrasar, Caseros</div>
+      </div>
+    </div>
+    <div class="op-grid">
+      <article class="op-card">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">La Dra. agrasar es una excelente profesional, guió y asesoró en todo momento. 100% recomendable</p>
+        <div class="op-autor">Juan<span> · Google · noviembre de 2026</span></div>
+      </article>
+      <article class="op-card">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Hace más de 10 años que confiamos en María y siempre recibimos una atención excelente, cálida y muy profesional. Es una persona muy responsable, atenta y de total confianza.<br/>Recomiendo el Estudio Jurídico Agrasar por el gran compromiso y tranquilidad que brinda. ⭐⭐⭐⭐⭐</p>
+        <div class="op-autor">Luis C.<span> · Google · mayo de 2026</span></div>
+      </article>
+      <article class="op-card">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Excelente atención x parte de María de los Angeles. Genia TOTAL!! Se ocupó de mí caso un poco complicado y lo logramos!!! 💯 Recomiendo a full. No se van a arrepentir!!! Gracias nuevamente x tu ayuda!!!!!😘</p>
+        <div class="op-autor">Andrea B.<span> · Google · junio de 2026</span></div>
+      </article>
+      <article class="op-card">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">La Dra. Agrasar, Angeles para sus clientes de años: se destaca por su empatia, responsabilidad y capacidad de respuesta. Hace mas de 15 años que es nuestra asesora en materia laboral.</p>
+        <div class="op-autor">Marina B.<span> · Google · octubre de 2025</span></div>
+      </article>
+      <article class="op-card">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Su capacidad para simplificar temas legales complejos y su disposición para responder todas mis preguntas hicieron que me sintiera respaldada y en buenas manos. Sin duda, su experiencia y conocimiento son invaluables.<br/>Si buscan a alguien que realmente entienda y se preocupe por su situación, María de los Ángeles es la abogada que necesitan. ¡Gracias por tu ayuda!</p>
+        <div class="op-autor">Miriam H.<span> · Google · octubre de 2024</span></div>
+      </article>
+      <article class="op-card">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Me ayudó con mi divorcio. Es una profesional muy atenta. Está en el detalle, explica y acompaña con claridad en sus palabras, lo cual me dio mucha tranquilidad y obviamente me solucionó mi situación!! La recomiendo 100%</p>
+        <div class="op-autor">Anto M.<span> · Google · julio de 2025</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Excelencia en las presentaciones y resoluciones de los casos</p>
+        <div class="op-autor">Daniel T.<span> · Google · septiembre de 2026</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Asesoramiento preciso y muy claro. Excelente acompañamiento. Gracias por todo!!!</p>
+        <div class="op-autor">Silvana B.<span> · Google · junio de 2026</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Estaba con dudas respecto a mi situación laboral y me supo asesorar muy bien , súper conforme! Muy amable y detallista. La recomiendo</p>
+        <div class="op-autor">Wanda C.<span> · Google · mayo de 2025</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Honestidad, diligencia, capacidad de negociación y cierre. Recomiendo el Estudio!!!</p>
+        <div class="op-autor">Jor<span> · Google · mayo de 2025</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">La mejor la re re recomiendo tenía un caso perdido no tenía nada me avían perdido todos mis papeles no tenía nada  pero dios mela puso en mi camino y no se como iso pero gracias ala abogada pude cobrar estoy muy contento y agradecido a ella y a dios mis gracias doctora la mejor</p>
+        <div class="op-autor">Daniel B.<span> · Google · noviembre de 2024</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Super recomendable, muy amable y con paciencia para explicar y despejarte las dudas.<br/>Mi caso lo resolvió super rápido 👌🏻.<br/>Gracias por representarme de manera tan profesional y efectiva. 😊</p>
+        <div class="op-autor">Agustin M.<span> · Google · febrero de 2024</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Exelente atención y gestión. Abogados serios y de confianza, súper recomendables</p>
+        <div class="op-autor">Gustavo B.<span> · Google · octubre de 2025</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">La verdad sin palabras la atención.honestidad...siempre que tengo una dudas están allí para sacarme la.... No duden en contra sus servicios....mil gracias 🙏❤️</p>
+        <div class="op-autor">Lorena V.<span> · Google · marzo de 2024</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Muy buena atención, seriedad y honestidad! Sin duda volvería a trabajar con ellas</p>
+        <div class="op-autor">Mara L.<span> · Google · febrero de 2024</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Excelentes abogadas. Destacó su paciencia y profesionalismo.  Las super recomiendo.</p>
+        <div class="op-autor">Yamila B.<span> · Google · agosto de 2024</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Súper recomendable, responsables y sobre todo mucha pasión a su vocación 🫂💖 lo recomiendo.. no lo duden</p>
+        <div class="op-autor">Ailen M.<span> · Google · septiembre de 2023</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Excelente profesional muy recomendable y por sobre toda las cosa excelente persona</p>
+        <div class="op-autor">Alejandro C.<span> · Google · enero de 2026</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Gracias dra. Agrazar ,excelente profecional ,excelente persona ,</p>
+        <div class="op-autor">Claudia P.<span> · Google · mayo de 2026</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Excelentes abogadas. Muy serias responsables y profesionales</p>
+        <div class="op-autor">Julio C.<span> · Google · mayo de 2023</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Un estudio cálido, honesto muy profesional, lo recomiendo!!!!!</p>
+        <div class="op-autor">Mariano C.<span> · Google · junio de 2020</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Excelentes profesionales</p>
+        <div class="op-autor">Susana F.<span> · Google · febrero de 2022</span></div>
+      </article>
+      <article class="op-card op-extra">
+        <div class="op-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+        <p class="op-texto">Muy buena atención 😃</p>
+        <div class="op-autor">Jorge D.<span> · Google · marzo de 2022</span></div>
+      </article>
+    </div>
+    <div class="op-acciones">
+      <button type="button" class="op-btn secundario" id="op-mas">Ver más opiniones</button>
+      <a class="op-btn secundario" href="https://www.google.com/maps/place/?q=place_id:ChIJP1xwksu5vJURBSriVLhRLII" target="_blank" rel="noopener">Ver todas en Google</a>
+      <a class="op-btn primario" href="https://search.google.com/local/writereview?placeid=ChIJP1xwksu5vJURBSriVLhRLII" target="_blank" rel="noopener">Dejá tu opinión</a>
+    </div>
+    <p class="op-nota-pie">Opiniones publicadas por clientes en Google, transcriptas textualmente. Calificación al 4 de diciembre de 2026.</p>
   </div>
 </section>
 
@@ -585,6 +747,10 @@ const base = 1284;
 let v = parseInt(localStorage.getItem('v_agrasar')||'0')+1;
 localStorage.setItem('v_agrasar',v);
 document.getElementById('visitas').textContent=(base+v).toLocaleString('es-AR');
+</script>
+<script>
+(function(){var b=document.getElementById('op-mas'),s=document.getElementById('opiniones');
+if(b&&s){b.addEventListener('click',function(){var a=s.classList.toggle('op-abiertas');b.textContent=a?'Ver menos':'Ver más opiniones';});}})();
 </script>
 </body>
 </html>
